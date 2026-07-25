@@ -8,9 +8,9 @@ Development task.
 
 ## Live URLs
 
-- **Landing page:** `TODO`
-- **Admin dashboard:** `TODO`
-- **GitHub repo:** `TODO`
+- **Landing page:** https://digital-heroes-eta-flax.vercel.app
+- **Admin dashboard:** https://digital-heroes-eta-flax.vercel.app/admin
+- **GitHub repo:** https://github.com/BEASTXCHAITANYA/Digital-Heroes.git
 
 ## Tech Stack
 
@@ -167,6 +167,8 @@ second Google account was created and added to the allowlist specifically
 for reviewers. Reviewer credentials are included in the submission (not
 committed to this public repo) — see the accompanying Drive submission / DM
 for the email and password.
+
+- **Email:** leaddeskreviewer@gmail.com
 
 This keeps real admin access scoped to actual owners of the project while
 still letting a reviewer sign in and click through the admin dashboard
